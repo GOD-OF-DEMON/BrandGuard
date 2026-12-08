@@ -18,6 +18,13 @@ This repository includes a standalone interactive demo in `index.html`. The demo
 
 Open `index.html` in a browser. No build step is required for this file.
 
+## Try the demo in 2 minutes
+
+1. Open `index.html` in your browser.
+2. Pick a sample item from the review queue.
+3. Check it against the brand guidelines.
+4. Try an approve / request-changes decision and see the activity update.
+
 ## Run the Next.js app locally
 
 Requirements: Node.js 20+ and npm.
